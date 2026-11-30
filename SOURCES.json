@@ -9,14 +9,14 @@
       "source": "set11_analysis.ipynb",
       "source_sha256": "3d472110acd56ce482538986b6ae3624a840d6fd2303d7f07325d74dbdab18cd",
       "origin": "source repository snapshot",
-      "file_sha256": "3d472110acd56ce482538986b6ae3624a840d6fd2303d7f07325d74dbdab18cd"
+      "file_sha256": "f03e794ef319626466804b29e51b3c0380526ef2ad3e07bccd204cd9654612b6"
     },
     {
-      "file": "set12/set12_analysis.ipynb",
+      "file": "set12_analysis.ipynb",
       "source": "set12/set12_analysis.ipynb",
       "source_sha256": "e2283e9ca95a399126512d77b4f9f9bb6df574c33e0f828513b82ce12a8e3d54",
       "origin": "source repository snapshot",
-      "file_sha256": "e2283e9ca95a399126512d77b4f9f9bb6df574c33e0f828513b82ce12a8e3d54"
+      "file_sha256": "7979fd4aa6fe5283f22797bbf7d71d18a90f93fc91704abaac3ee1e48183568a"
     },
     {
       "file": "workflow/selection.py",
@@ -30,7 +30,7 @@
       "source": "workflow/rebuild.py",
       "source_sha256": "b57fafe97c7e55580ac3b861b9d9595465e481b0188ff0744831469bd42a4ec9",
       "origin": "source repository snapshot",
-      "file_sha256": "af789e41dced42ef25c9d5c60c56ac36b08f1f1f8f47a8bd0845660cef7ba0fb"
+      "file_sha256": "dd996d848cd1058efbb9f05a7dfa749b15b6901dddc657552c7310d9e399fca0"
     },
     {
       "file": "workflow/qc_adapter.py",
@@ -51,7 +51,7 @@
       "source": "workflow/compare_sorters.py",
       "source_sha256": "b1bd2c2efdbb11e7878858e1f7b83d0d1b075400ee016b62610ed97b77452309",
       "origin": "source repository snapshot",
-      "file_sha256": "0a4b1233db748fe8bcb45b9d7f90026e9bc5f5763219c2cc1392dc43fb125154"
+      "file_sha256": "a05937f5a5cba663523aedef71469cc097460fada2a77de3969fb6bdf882d70e"
     },
     {
       "file": "workflow/config/thresholds_used.json",
@@ -93,21 +93,21 @@
       "source": "Final local Appendix C/plot_frequency.py",
       "source_sha256": "67f1de25c0279c07e9e41bfa447e9d758156944fbad7d0293193cbeb0eb9671d",
       "origin": "saved local experiment",
-      "file_sha256": "b1422a30710d2d9dc5267f0b4be5a9166bd616b10bf22e2cb632a6ba3a85dde5"
+      "file_sha256": "34f9ae4efad451dca32b1d0b2e551a1d9d0f2a5494d8d0bab9f44bec7a2f7e64"
     },
     {
       "file": "report/footprint.py",
       "source": "Historical R60 footprint experiment/measure.py",
       "source_sha256": "f371ec2eb023eb9ab04c2148327ec8c92ff68bf920db1aee30a08be311fec351",
       "origin": "saved local experiment",
-      "file_sha256": "be6dce792aa6e17c37ce7e483c1f1fdbb6993058816809bfe32b53fb25820232"
+      "file_sha256": "a6b5bde0bf31791840a758c9eea7346b0c20186c9566f7b099c6e631d0df695c"
     },
     {
       "file": "report/merge_groups.py",
       "source": "Historical R60 footprint experiment/decide.py",
       "source_sha256": "a22f2ae4e44ea49bfef29d98d86135e84ce14d169c3b70e1d7c9384117be8486",
       "origin": "saved local experiment",
-      "file_sha256": "c6d70ff922b8d66030e0dedeb3081ef63d7291d001f4839ba0b4559a381accf7"
+      "file_sha256": "47e6708b07b2891224f0d861315153aa2b0e30102f03d56248192ec108648c11"
     },
     {
       "file": "report/wavelet_calibration.py",
@@ -135,14 +135,14 @@
       "source": "R60/SI_RUN/comparison_gmm_cap_sensitivity/analyze.py",
       "source_sha256": "7c03e454e5efbef5b43c8eb348d6f373715b723aa222a4f4eb0571a8963cff5c",
       "origin": "saved local experiment",
-      "file_sha256": "3cfc2475a7cbb4efcf0b08abfd42a3c35a125620bafe1d02504d4d86b6d2cecd"
+      "file_sha256": "8f7e46f2192a9a0127062b28b26efe7b31dc4e5cd8d993b607f0eebbc61da162"
     },
     {
       "file": "report/cap_cases.py",
       "source": "R60/SI_RUN/comparison_gmm_cap_sensitivity/cases.py",
       "source_sha256": "8f36002b92c651647f378f6b292b9af25c9d823d0f386f8d30850030c6e14d93",
       "origin": "saved local experiment",
-      "file_sha256": "b618a53fb095460c4fb8ed68dba75e4d355d0c7342cfdb3d82d9d9b54f74e9f5"
+      "file_sha256": "4cd4bc2ad44d726dd0c0c81e5e29b337a0ff03eb4bbaae41600797bb26ca4836"
     },
     {
       "file": "report/sorter_runs.py",
@@ -155,7 +155,7 @@
       "file": "report/activity.py",
       "source": "Small entry point reusing notebook cells 15-17 for the documented SU+MU cohorts",
       "origin": "curation entry point",
-      "file_sha256": "5f24f8d2930f0ff2cb267616865cd0405519ab6bdafbdda082714eeeb60d3023"
+      "file_sha256": "3127f7dcd83328949ad64ffcc54cd71fa94756620ae60a7ec633c1a502b72f7a"
     },
     {
       "file": "report/gmm_caps.py",
@@ -165,9 +165,28 @@
     },
     {
       "file": "requirements.txt",
-      "source": "Unchanged source repository requirements",
+      "source": "Source repository notebook/report dependencies",
       "origin": "source repository snapshot",
       "file_sha256": "c86618ecc90cabc3fcbac7da1e8ca025d5f9c7176b988290a95fd67413930e7e"
+    },
+    {
+      "file": "report/figure9.py",
+      "source": "Reconstructed Figure 9 layout from the final report, using unchanged saved pair counts and shared-event flags",
+      "origin": "curation entry point",
+      "file_sha256": "a8fee6f948e38d8c3743940a082a9615fd5db81a7cb18cd7cffa4190420f4fb7"
+    },
+    {
+      "file": "requirements-qc.txt",
+      "source": "Recorded Bombcell 0.93 source commit and QC dependency versions",
+      "origin": "curation entry point",
+      "file_sha256": "0cf29f59782e3eb6487434e3afee582a58145d64cbfe9628bdb57a13f08c6f0b"
+    },
+    {
+      "file": "requirements-sorting.txt",
+      "source": "Recorded SpikeInterface 0.106.0 and MountainSort5 0.5.10 versions",
+      "origin": "curation entry point",
+      "file_sha256": "5891b8295d132b6c0a13111548ae1f508830b70f5e0ba01db40b4076d6cdd46d"
     }
-  ]
+  ],
+  "revision": "Root-level notebooks, explicit historical input paths, dependency instructions, Figure 9 reconstruction, and executed validation."
 }

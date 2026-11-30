@@ -2,7 +2,7 @@ import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from cap_compare import RUNS, step, msload, save, cover
+from cap_compare import RUNS, ccols, step, msload, save, cover
 import itertools
 import matplotlib.pyplot as plt
 
@@ -11,7 +11,6 @@ def cases():
         pre = pd.read_csv(C / 'event_lineage.csv.gz')
         byold = dict(tuple(pre.groupby('u30', sort=False)))
         wave = np.load(D[30] / 'results/05_waveforms/waveforms.npy', mmap_mode='r')
-        flow = pd.read_csv(C / 'event_flow_pre13.csv')
         obj = msload()
         cons = pd.read_csv(OLD / 'consensus_groups.csv')
         cons = cons[cons.distinct_runs == 4].set_index('local')
@@ -224,7 +223,9 @@ if __name__ == '__main__':
     p.add_argument('run', type=Path)
     p.add_argument('--trial-events', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
+    p.add_argument('--cap8', type=Path, required=True)
+    p.add_argument('--cap5', type=Path, required=True)
     a = p.parse_args()
-    cap_compare.configure(a.run, a.out, a.trial_events)
+    cap_compare.configure(a.run, a.out, a.trial_events, a.cap8, a.cap5)
     (C, O, OLD, D) = (cap_compare.C, cap_compare.O, cap_compare.OLD, cap_compare.D)
     cases()

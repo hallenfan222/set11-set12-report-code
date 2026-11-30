@@ -2,7 +2,7 @@ import json, itertools
 import numpy as np
 import pandas as pd
 from scipy.stats import false_discovery_control
-from footprint import O, D, R, F, OFF, cc, match, independent
+from footprint import O, R, F, CACHE, OFF, cc, match, independent
 p = pd.read_csv(O / 'pair_measurements.csv')
 ctrl = pd.read_csv(O / 'same_unit_controls.csv').set_index('unit_id')
 tpl = np.load(O / 'pair_templates_uv.npy', mmap_mode='r')
@@ -96,7 +96,7 @@ g = {u: v.sort_values(['sample_index', 'event_id']) for (u, v) in pre.groupby('u
 ch = pd.read_csv(R / '01_input_check/channels.csv').query('include').set_index('channel')
 rec = pd.read_csv(R / '01_input_check/recording_summary.csv').iloc[0]
 vol = np.memmap(
-    D / 'r60_run/bombcell/cache/b_preprocessed_uv.float32',
+    CACHE,
     mode='r',
     dtype='float32',
     shape=(int(rec.valid_samples), len(ch))

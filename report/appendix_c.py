@@ -125,13 +125,13 @@ def prepare(root, out):
         ids = ', '.join(summary.unit_id.iloc[i:i + 6])
         captions.append(f'Figure C{i // 6 + 1}. Frequency responses of Set11 A-union-B units {ids}. Dashed gray: the common mean firing rate across all 410 pre-stimulus 200 ms windows. Green: mean rate during the ten 0-200 ms presentations of each frequency. Blue: stimulus rate minus the common baseline. Circles mark all observed maxima, including ties. The q values are unchanged from the 32-unit frequency-effect test.')
     (out / 'captions.md').write_text('\n\n'.join(captions) + '\n')
-    plot_frequency(summary, detail, np.sort(detail.frequency_hz.unique()), out)
+    plot_frequency(summary, detail, out)
     last = out / 'figure_C6.png'
     with Image.open(last) as im:
         im.crop((0, 0, im.width, round(im.height * (1 - 0.5726937)))).save(last, dpi=(300, 300))
     print(json.dumps({k: v for (k, v) in result.items() if k not in ['inputs', 'order']}, indent=2))
 
-def plot_frequency(summary, detail, freq, out):
+def plot_frequency(summary, detail, out):
     from matplotlib.lines import Line2D
     plt.rcParams.update({
         'font.size': 9,

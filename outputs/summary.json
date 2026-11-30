@@ -1,0 +1,30 @@
+[
+  {
+    "dataset": "Set11",
+    "candidate_units": 148,
+    "candidate_spikes": 99357,
+    "primary_units": 32,
+    "primary_spikes": 14585,
+    "tier_A": 13,
+    "tier_B": 31,
+    "sound_enhanced": 17,
+    "sound_suppressed": 0,
+    "frequency_significant": 0,
+    "pairs": 496,
+    "significant_pairs": 8
+  },
+  {
+    "dataset": "Set12",
+    "candidate_units": 1,
+    "candidate_spikes": 197,
+    "primary_units": 1,
+    "primary_spikes": 197,
+    "tier_A": 0,
+    "tier_B": 1,
+    "sound_enhanced": 0,
+    "sound_suppressed": 0,
+    "frequency_significant": 0,
+    "pairs": 0,
+    "significant_pairs": 0
+  }
+]

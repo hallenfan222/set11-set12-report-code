@@ -10,14 +10,14 @@ def sorting(frame, fs):
     trains = {key: np.sort(g.sample_index.to_numpy(np.int64)) for (key, g) in frame.groupby('unit_id')}
     return si.NumpySorting.from_unit_dict(trains, fs)
 
-def compare(root):
-    results = root / 'results'
+def compare(root, dataset):
+    results = root / 'results' / f'set{dataset}'
     independent = results / 'independent_sorting'
     candidates = pd.read_csv(results / 'candidate_selection/main_spikes.csv')
     fs = int(pd.read_csv(results / '01_input_check/recording_summary.csv').sample_rate_hz.item())
     n = int(pd.read_csv(results / '01_input_check/recording_summary.csv').valid_samples.item())
     gmm = sorting(candidates, fs)
-    tags = ['default', 'nofilter'] if root.name == 'set12' else ['local', 'nov02', 'default', 'nofilter']
+    tags = ['default', 'nofilter'] if dataset == '12' else ['local', 'nov02', 'default', 'nofilter']
     matches = []
     hashes = {}
     for tag in tags:
@@ -60,4 +60,4 @@ if __name__ == '__main__':
     parser.add_argument('dataset', choices=['11', '12'])
     dataset = parser.parse_args().dataset
     root = Path(__file__).resolve().parents[1]
-    compare(root if dataset == '11' else root / 'set12')
+    compare(root, dataset)

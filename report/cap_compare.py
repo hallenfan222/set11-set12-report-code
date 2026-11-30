@@ -14,12 +14,12 @@ RUNS = ['local', 'nov02', 'default', 'nofilter']
 CAPS = [30, 8, 5]
 ccols = [f'contact_{i}' for i in range(6)]
 
-def configure(run, out, trial):
+def configure(run, out, trial, cap8, cap5):
     global R, C, O, OLD, D, TRIAL
     (R, C, TRIAL) = (run, out, trial)
     O = R / 'SI_RUN'
     OLD = O / 'comparison'
-    D = {30: R, **{k: R / 'DIAG' / f'set11-spike-sorting-reanalysis_r60_cap{k}' for k in (8, 5)}}
+    D = {30: R, 8: cap8, 5: cap5}
     C.mkdir(parents=True, exist_ok=True)
 
 @contextmanager
@@ -193,6 +193,7 @@ def compute():
     fsum = []
     revsum = []
     ampall = []
+    amp = {}
     bins = ['<1.5', '[1.5,2)', '[2,3)', '>=3']
     for k in [8, 5]:
         sub = main[k]
@@ -387,6 +388,8 @@ if __name__ == '__main__':
     p.add_argument('run', type=Path)
     p.add_argument('--trial-events', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
+    p.add_argument('--cap8', type=Path, required=True)
+    p.add_argument('--cap5', type=Path, required=True)
     a = p.parse_args()
-    configure(a.run, a.out, a.trial_events)
+    configure(a.run, a.out, a.trial_events, a.cap8, a.cap5)
     compute()

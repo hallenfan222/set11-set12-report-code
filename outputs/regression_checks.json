@@ -1,0 +1,21 @@
+{
+  "set11_notebook": "Only input/output path setup changed; Set11 also removes three unused cell-8 functions. All other cell sources unchanged.",
+  "set11_frequency": "Every numerical column and per-unit sound-response class matched the archived candidate and primary tables.",
+  "set11_primary_pngs": "All three notebook summary PNGs are pixel-identical.",
+  "set12_notebook": "Only cell-1 input/output path setup changed; all other cell sources are unchanged.",
+  "set12_frequency": "Every numerical column and per-unit sound-response class matched the archived candidate and primary tables.",
+  "set12_primary_pngs": "All three notebook summary PNGs are pixel-identical.",
+  "reexecuted_csv_comparisons": {
+    "appendix": 2,
+    "caps_pass": 19,
+    "activity11": 15,
+    "activity12": 15
+  },
+  "plot_checks": "Six Appendix C pages and six cap-case PNGs remain pixel-identical to the previously verified outputs.",
+  "english_and_syntax": "All distributed text and code are English; all Python and notebook cells compile.",
+  "historical_merge": {
+    "units": 407,
+    "events": 91148,
+    "merge_pairs": 4
+  }
+}

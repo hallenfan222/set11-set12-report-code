@@ -160,11 +160,12 @@ if __name__ == '__main__':
     )
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    root = root if args.dataset == '11' else root / 'set12'
+    if args.scratch:
+        args.scratch.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=args.scratch) as work:
         temp = Path(work)
         state = replay_reader(root, args.dataset, temp)
         if args.stage == 'qc':
-            qc(state, root / 'results', temp)
+            qc(state, root / 'results' / f'set{args.dataset}', temp)
         else:
-            mountain(state, root / 'results', args.dataset, temp)
+            mountain(state, root / 'results' / f'set{args.dataset}', args.dataset, temp)

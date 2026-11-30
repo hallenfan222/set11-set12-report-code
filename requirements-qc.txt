@@ -1,0 +1,4 @@
+-r requirements.txt
+spikeinterface[full]==0.106.0
+probeinterface==0.5.0
+bombcell @ git+https://github.com/Julie-Fabre/bombcell.git@753559eb7a1d73d51f8182ecdfab5d67e6a13696#subdirectory=py_bombcell

@@ -1,0 +1,2 @@
+unit_id,channel,cluster,quality_label,events_after_dedup,duplicate_flagged_events,amplitude_ratio,in_A,in_B
+CH38_C6,38,6,single_unit,197,0,2.6923687040250255,no,yes

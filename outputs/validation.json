@@ -1,0 +1,106 @@
+[
+  {
+    "dataset": 11,
+    "step": "cell_1",
+    "seconds": 0.8352886670036241,
+    "stdout": "Dataset: Set 11\nResults: set11\n"
+  },
+  {
+    "dataset": 11,
+    "step": "cell_2",
+    "seconds": 2.09287829202367,
+    "stdout": "                         value\nconnected_channels     63.0000\nsample_rate_hz      30000.0000\nduration_seconds      336.5888\n"
+  },
+  {
+    "dataset": 11,
+    "step": "cell_3",
+    "seconds": 9.255740833003074,
+    "stdout": "Channels used: 63; excluded: [38]\nConnected channels with ADC saturation: []\n"
+  },
+  {
+    "dataset": 11,
+    "step": "cell_4",
+    "seconds": 0.0026370830019004643,
+    "stdout": ""
+  },
+  {
+    "dataset": 11,
+    "step": "sorter_matching",
+    "seconds": 2.285020874987822,
+    "stdout": ""
+  },
+  {
+    "dataset": 11,
+    "step": "cell_12_classification",
+    "stdout": "     physiology  shape  separation\n              2      0           2\nno          161    208         181\nyes         338    293         318\nsingle_unit candidates before the 3 ms ISI rule: 184\nquality_label\nmulti_unit             174\nsingle_unit            164\nlow_quality            161\ninsufficient_events      2\n"
+  },
+  {
+    "dataset": 11,
+    "step": "cell_15",
+    "seconds": 13.066680499992799,
+    "stdout": "loading events...\n148 units aligned to 410 sound onsets; 41 frequencies.\n32 units aligned to 410 sound onsets; 41 frequencies.\n"
+  },
+  {
+    "dataset": 11,
+    "step": "cell_16",
+    "seconds": 8.947763583972119,
+    "stdout": ""
+  },
+  {
+    "dataset": 11,
+    "step": "completed",
+    "seconds": 37.397327417042106
+  },
+  {
+    "dataset": 12,
+    "step": "cell_1",
+    "seconds": 0.00040033302502706647,
+    "stdout": "Dataset: Set 12\nResults: set12\n"
+  },
+  {
+    "dataset": 12,
+    "step": "cell_2",
+    "seconds": 1.9317361670546234,
+    "stdout": "                           value\nconnected_channels     62.000000\nsample_rate_hz      30000.000000\nduration_seconds      326.741333\n"
+  },
+  {
+    "dataset": 12,
+    "step": "cell_3",
+    "seconds": 10.53398379200371,
+    "stdout": "Channels used: 62; excluded: [57, 59]\nConnected channels with ADC saturation: []\n"
+  },
+  {
+    "dataset": 12,
+    "step": "cell_4",
+    "seconds": 0.001836167008150369,
+    "stdout": ""
+  },
+  {
+    "dataset": 12,
+    "step": "sorter_matching",
+    "seconds": 1.9665697920136154,
+    "stdout": ""
+  },
+  {
+    "dataset": 12,
+    "step": "cell_12_classification",
+    "stdout": "     physiology  shape  separation\n              1      0           1\nno           67    124          17\nyes          61      5         111\nsingle_unit candidates before the 3 ms ISI rule: 4\nquality_label\nlow_quality            67\nmulti_unit             60\ninsufficient_events     1\nsingle_unit             1\n"
+  },
+  {
+    "dataset": 12,
+    "step": "cell_15",
+    "seconds": 0.2724287079763599,
+    "stdout": "1 units aligned to 410 sound onsets; 41 frequencies.\n1 units aligned to 410 sound onsets; 41 frequencies.\n"
+  },
+  {
+    "dataset": 12,
+    "step": "cell_16",
+    "seconds": 1.0550564589793794,
+    "stdout": ""
+  },
+  {
+    "dataset": 12,
+    "step": "completed",
+    "seconds": 15.852966875012498
+  }
+]

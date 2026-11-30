@@ -1,16 +1,38 @@
 # Validation
 
-Prepared on 2026-11-29 from source commit `1a82cb9e93adb2086659cbc42ec2088ef32ab40b` and the recorded local experiment scripts.
+Validated on 2026-11-29 against source commit `1a82cb9e93adb2086659cbc42ec2088ef32ab40b` and the verified historical experiment outputs.
 
-- The source cells of both notebooks are identical to that commit; only empty execution/output metadata was normalized.
-- All Python files compile. The code, notebook sources and configuration files contain no Chinese characters, type annotations, or long explanatory docstrings. Required exported provenance text remains in English.
-- Six response-property and six frequency-detail tables were recomputed from saved spikes/TTL information. All numeric columns matched the archived tables at `rtol=atol=1e-12`; the only changed descriptive text was the English `undefined` label.
-- All 26 response-summary PNGs and all six Appendix C PNGs were pixel-identical to the final archived/local originals.
-- The four SU+MU frequency analyses reproduced the saved numerical summaries: Set11 314 groups/172,605 events and 45/21,525; Set12 58/5,519 and 4/812. Thirty-four numeric fields per Set11 table and thirty-four/thirty-five per Set12 table matched. No interval-jitter rerun was needed for these checks.
-- The eight 411/407-unit sorter comparisons, the eight cap-8/cap-5 comparisons, consensus, coverage, event-lineage and noise calculations ran from saved inputs. Thirty-five corresponding CSVs matched numerically; all six cap-case PNGs were pixel-identical.
-- Reusing saved footprint measurements reproduced the four historical merges, 407 trial units and 91,148 retained events.
-- Shared-event filtering reproduced two flagged units. Removing those endpoints and recalculating Holm on the original p values gave 435 pairs, of which five were significant.
+## Changes and checks
 
-Cleanup removed comments/docstrings/type hints, unused imports/variables, repeated helper implementations, interrupted-run checkpoints and machine-specific path constants. Necessary event identity, waveform alignment, input-signature and time-axis checks remain. New small entry points reuse notebook functions for SU+MU analyses and prepare cap-specific notebook copies. The shared-event sensitivity entry exposes the calculation described in the report.
+- Both notebooks are at the root; runtime results go to `results/set11/` and `results/set12/`. Input selection still uses `SPIKE_PROJECT_DIR` and the original course reader.
+- Source comparison confirmed that only cell-1 path setup changed in both notebooks. Set11 cell 8 also lost three unused diagnostics: `compare_voltage_thresholds`, `check_peak_interval`, and `plot_interval_comparison`. The other 15 Set11 cells and 16 Set12 cells are unchanged, including parameters, plot code, export names and column names.
+- Removed the unused `flow` read in `cap_cases.py` and unused `freq` argument in `appendix_c.py`. Historical cap and footprint input paths are now explicit arguments/environment variables.
+- Actual reruns exposed two missing definitions in the previously cleaned cap scripts: `amp = {}` and the `ccols` import. Both were restored and the commands completed. These repairs restore the original calculation; they do not alter any threshold or matching rule.
+- All distributed code/text was scanned for Chinese characters and private absolute paths. Python files and every notebook cell compile. Necessary identity and input checks remain.
 
-This validation does not claim a fresh end-to-end rerun from raw voltage. Detection, GMM fitting, Bombcell, MountainSort5, original wavelet calibration and million-draw pair tests were not rerun while curating this repository. Their recorded code and parameters are preserved; external data and the correct environment remain necessary.
+## Executed with verified saved inputs
+
+| Step | Set11 | Set12 |
+|---|---:|---:|
+| Reader/setup cells 1–4 | 12.19 s | 12.47 s |
+| Independent-sorter matching | 2.29 s | 1.97 s |
+| Cell 15, both candidate and primary cohorts | 13.07 s | 0.27 s |
+| Cell 16, both candidate and primary cohorts | 8.95 s | 1.06 s |
+
+The original cell-12 numerical classification block was also executed from saved group metrics and Bombcell metrics. It reproduced Set11's 164 SU, 174 MU, 161 low-quality and 2 insufficient-event groups; Set12 reproduced 1 SU, 60 MU, 67 low-quality and 1 insufficient-event group. These are pre-deduplication classes, not the final primary cohorts.
+
+The final cohorts reproduced 148 candidates / 99,357 spikes and 32 primary units / 14,585 spikes for Set11; Set12 reproduced 1 candidate/primary unit / 197 spikes. All numerical frequency-summary fields, per-frequency fields, classifications, candidate identities and primary identities matched the saved outputs (floating-point tolerance `1e-12`).
+
+Primary raster/PSTH and frequency-curve PDFs have identical page drawing streams (40 pages in total). All six primary notebook summary PNGs are pixel-identical. The older Set12 candidate raster PDF uses different font/layout settings; its counts and plotted data agree, and the existing file was not replaced.
+
+The changed supplementary entries were rerun: Appendix C, both SU+MU datasets, cap comparisons, cap waveform cases, and the footprint merge decision using saved waveform measurements. The compared numerical tables matched. All six Appendix C PNGs and six cap-case PNGs remain pixel-identical. The historical merge again yields 407 units / 91,148 spikes. Six response-property datasets and 26 summary PNGs retain the previously verified outputs because their calculation/plot scripts were unchanged.
+
+Figure 9 now has an executable plotting entry and saved inputs. It uses the original 8 significant pairs, 41 lag bins, histogram counts, Holm p values and two shared-event highlights. The original report image is retained unchanged; the reconstructed layout is not claimed to be pixel-identical.
+
+## Reused work
+
+This was not a fresh end-to-end run from raw voltage. Detection, PCA/GMM, Bombcell metrics, MountainSort5 trains, wavelet/deduplication outputs and 999,999-draw pair tests were reused. Before reusing pair results, unit IDs, event IDs and sample times were checked against the regenerated primary tables. The two original cell-17 sources are unchanged. Set11 retains 8 significant pairs out of 496; Set12 has zero testable pairs.
+
+No dependency was installed or upgraded. QC/sorting installation files are pinned to the recorded versions/source commit, but were not installed afresh during this task. The original repository and its existing untracked appendix files were not modified.
+
+See [outputs/INDEX.md](outputs/INDEX.md) for the saved key outputs and machine-readable checks.

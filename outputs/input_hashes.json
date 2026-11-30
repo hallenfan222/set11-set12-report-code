@@ -1,0 +1,386 @@
+[
+  {
+    "dataset": 11,
+    "source": "results/01_input_check/recording_summary.csv",
+    "sha256": "9618eabc142d894d5ecd47b34da60601ef9e06c14a3b2f7d2a4eeec7a1096505"
+  },
+  {
+    "dataset": 11,
+    "source": "results/01_input_check/channels.csv",
+    "sha256": "1335f5f1f8433208b2afba2b1bf3310374e920930800e9b6047c1a467dfc3df0"
+  },
+  {
+    "dataset": 11,
+    "source": "results/03_peak_detection/candidate_peaks.csv",
+    "sha256": "9ee9dba3e26212dd06675b4869161093add338f64c620243332baba0d5e10c10"
+  },
+  {
+    "dataset": 11,
+    "source": "results/03_peak_detection/thresholds.csv",
+    "sha256": "026e4313d0a990ed8028f99492be3820b85ad317d5059994ad50fc3a9a71060e"
+  },
+  {
+    "dataset": 11,
+    "source": "results/06_sorting/cluster_assignments.csv",
+    "sha256": "4a0822c81a09159a4b74dcd78795e40e16ab43ac7147093374e96ca8444c7f53"
+  },
+  {
+    "dataset": 11,
+    "source": "results/06_sorting/model_search.csv",
+    "sha256": "a09fc8d4f7b8397c85d3e50a3aea0cf20513e7e050f2f4a0b876772a27f6eb41"
+  },
+  {
+    "dataset": 11,
+    "source": "results/07_quality/neighbor_pairs.csv",
+    "sha256": "048edb3d6874a0c856ca51ad7e9f0a42279e5b8ad3949afbb4e6c6b378ccb7e1"
+  },
+  {
+    "dataset": 11,
+    "source": "results/07_quality/spike_times.csv",
+    "sha256": "2b5efd80866cb8812569fcd4d8b52764f4fd53b39220ec0cd716fb023cffb5d4"
+  },
+  {
+    "dataset": 11,
+    "source": "results/07_quality/merge_trials.csv",
+    "sha256": "8761cc56246a96e5027d6fceb120a36fd9b3c335e5175ed2a2b9ab4568e00f12"
+  },
+  {
+    "dataset": 11,
+    "source": "results/07_quality/unit_summary.csv",
+    "sha256": "6f993f824d854b0d3af2da89b4ac7f3f3be660ff781d2824a245ca3757d1b621"
+  },
+  {
+    "dataset": 11,
+    "source": "results/07_quality/group_metrics.csv",
+    "sha256": "721828bcd8bf1cfe4baddf29dd4d11eb252f05dedf37973faf497bf31a93f724"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/thresholds_used.json",
+    "sha256": "5e5e59222727ec4c887d3ab3944b9ecaa795d07ecd725bf4bbbe923cb881beea"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/input_identity.json",
+    "sha256": "5373face6440073a068a77b9a432e0dd2762edc54c5cc085f45015c426ba145c"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/all_extension_parameters.json",
+    "sha256": "2656bf725c4f19d58c169635e39a77e4637d9d042fb5d01585c5f006fd8b38ae"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/metrics.csv",
+    "sha256": "8275c51026d8d614bfb6883109dbad665978b512c7cdcc221f3389c769556370"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/qc_params.json",
+    "sha256": "ecebe1cdef5e53fab43b5175bde5f6c47be3b1c0ba5d03b88134550efedcc99a"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/disabled_metrics.json",
+    "sha256": "d53d740d6240bc0086b48479fafc2d8038d381b279af9106009c82823a45599a"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/status.json",
+    "sha256": "8995db2fe204f928995757788e73668f6c7f06fc44722a2f730e7efb7b53a32b"
+  },
+  {
+    "dataset": 11,
+    "source": "results/numeric_qc/environment.json",
+    "sha256": "003e650f9421346e093feee51170f13d3f4a0ec996486e97fc9976ebb2f0cb0d"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/run_versions.json",
+    "sha256": "7caa1ed22d06e6898595f478074dd26e3b9e058499bd6d46abfdd847b8c77d36"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/spikes_default.csv",
+    "sha256": "d81103dee807de9aadd1077ea4f838ccffb58f1aadc015185957ef822575230b"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/units_nofilter.csv",
+    "sha256": "99c073ea37808508706ca90539fcb8270218555af39c54929224482da4bd0407"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/spikes_nofilter.csv",
+    "sha256": "d973b42d82bcca3bc2957c30a0aeccc3e2f1a85b64fc1d18fca84903e9aa90b6"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/input_identity.json",
+    "sha256": "8711d5afc02e7b0181aceeea8a78a933d83ba1630440678af18509993d3180a3"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/matches.csv",
+    "sha256": "00fb309e9d506ff45c51e128bf31058c43b93cf210ef6b671cf9591d1665485e"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/spikes_local.csv",
+    "sha256": "75729ca367a28b610e3b03e10d79284cf4cfb3fe0cfd6a17a2fb770683e95cde"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/spikes_nov02.csv",
+    "sha256": "a5224b526bf3daa8ca9d2b15ce07fc4408825555f0add00cc1f2153a16fc4515"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/units_default.csv",
+    "sha256": "52e516ab11949a010bd778cc669c8228d074db04c33dedd4eef42c4920c5a82b"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/origin_verified.json",
+    "sha256": "9fc8e772e4c9d1da2b0b19dfcc05763363249f0ebfde1b218d62c9bf96ecc9c7"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/units_nov02.csv",
+    "sha256": "d7bcabbf1ba5b48cb50ec12abdd831b617785b48f7c17612590e2857f09cea2b"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/units_local.csv",
+    "sha256": "47c96af763c5d19409e8f17d147df61cad3c44904243d31f99b56af0f9640691"
+  },
+  {
+    "dataset": 11,
+    "source": "results/independent_sorting/sorter_defaults.json",
+    "sha256": "07dbfe77f5eb89245b4fee659e540e975e0d2a37f57898469fa90b87f94161e1"
+  },
+  {
+    "dataset": 11,
+    "source": "results/candidate_selection/main_units.csv",
+    "sha256": "9f1bc910f290836f37d3ed00af7156fe14f89f7082b9d145d1a23ac44b9e2ca2"
+  },
+  {
+    "dataset": 11,
+    "source": "results/candidate_selection/main_spikes.csv",
+    "sha256": "0a7771cc33651adf30ab9a494db51dd13ebe05efa1f12ad89c589c52daa9343f"
+  },
+  {
+    "dataset": 11,
+    "source": "results/candidate_selection/tier_units.csv",
+    "sha256": "434af6400e4163505cb485bb51b0d84a906a702d2b14ccb7be6abe7fb951dc57"
+  },
+  {
+    "dataset": 11,
+    "source": "results/10_pair_correlations/pair_summary.csv",
+    "sha256": "c30b38c96f3670eb3540089f19e48d73d2769867391e88396044ba2f1f826321",
+    "reuse": "identical primary event identities and sample times; unchanged cell 17"
+  },
+  {
+    "dataset": 11,
+    "source": "results/10_pair_correlations/correlograms.npz",
+    "sha256": "04353f3d32368d542611dc58b9f0e6b840c80e8c8080b9660d6519918df56d39",
+    "reuse": "identical primary event identities and sample times; unchanged cell 17"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/01_input_check/recording_summary.csv",
+    "sha256": "b4bb75c2f21f068bbfe9cea92b7cff39c10c8484c297f17a3b9cb632351af598"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/01_input_check/channels.csv",
+    "sha256": "bc6c59c552805bb7ef4a44793a17e86babdc5cacb17c67588df127f5d27273a9"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/03_peak_detection/candidate_peaks.csv",
+    "sha256": "09e02cb4cc79a39daa0b609da322af483485e6f39251d8a5b72f3a824f3858f3"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/03_peak_detection/thresholds.csv",
+    "sha256": "b79ea3ebe7d0fba13d42f6d4714ffc86866c24ab0a427bef137e97a5961705c7"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/06_sorting/cluster_assignments.csv",
+    "sha256": "9d9bc536fd9fb7cfb8dd934a370322ae34caba7c2a02aaf7de706d682e53680c"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/06_sorting/model_search.csv",
+    "sha256": "535beeaee108a56af731a9d5af596e30084c62c05d1b45b536b418c65ec3d460"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/07_quality/neighbor_pairs.csv",
+    "sha256": "004addad7a587036bf759599c2e178eeb5aad822560f6dc4a66536ed1dd1dca7"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/07_quality/spike_times.csv",
+    "sha256": "f3c3d55db66887f77ec2b6f5abd48b6273c760499e5990e136cb11d5ac8cc701"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/07_quality/merge_trials.csv",
+    "sha256": "72f168e8f82a384aa3ce503f9778e5a976ac80c3a088a0aaac7d2b70ae7bda6d"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/07_quality/unit_summary.csv",
+    "sha256": "faf0bec2edb379a0688eeb9fb5927d8da5fef731c9ea9e0d3a18bf1bf0bbf80b"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/07_quality/group_metrics.csv",
+    "sha256": "a28f18245f533776587f03d5771eb15f94d001632602e1766eb210f59d1bdc16"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/thresholds_used.json",
+    "sha256": "5e5e59222727ec4c887d3ab3944b9ecaa795d07ecd725bf4bbbe923cb881beea"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/input_identity.json",
+    "sha256": "dd5760274ee634db115fa0d6d8bba2dcc533ae6bb3c26d482d9a571d4ddd51d8"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/all_extension_parameters.json",
+    "sha256": "2656bf725c4f19d58c169635e39a77e4637d9d042fb5d01585c5f006fd8b38ae"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/metrics.csv",
+    "sha256": "f4aa93220bf092c3899748896fc445b4b2202bca52b11f2d18e0171cbffd962b"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/qc_params.json",
+    "sha256": "ecebe1cdef5e53fab43b5175bde5f6c47be3b1c0ba5d03b88134550efedcc99a"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/disabled_metrics.json",
+    "sha256": "d53d740d6240bc0086b48479fafc2d8038d381b279af9106009c82823a45599a"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/status.json",
+    "sha256": "0e12bfbab45194acbfbcb48fc53ba5fc6154adf55bb9fe8e006e7c1402be04dc"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/numeric_qc/environment.json",
+    "sha256": "003e650f9421346e093feee51170f13d3f4a0ec996486e97fc9976ebb2f0cb0d"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/run_versions.json",
+    "sha256": "18b20f91cac8506ee2bbb17ded1b23b1f00b9fd63dd790359364a6927b94fb8a"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/spikes_default.csv",
+    "sha256": "306ce253b069d7e712d474f2d409072e51552666ea91988b7abcf23bc71f42a2"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/units_nofilter.csv",
+    "sha256": "ec61bf7188a91a74ae6ef8c3cbb784ded883db039331197e8121faae3c96e2a2"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/spikes_nofilter.csv",
+    "sha256": "97b72fcedeab9ab6526101063918d61d69216bf28b324c2b9c6486b117cf4172"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/input_identity.json",
+    "sha256": "7eb0ad40dd7467459afb4f72362a5592c7d419d083ae91dcfaefab2ef5e91dfe"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/matches.csv",
+    "sha256": "14d219bcd75a6de11d10bbe46e33b83d298d0c5d481c92c52b459f0fec39806e"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/comparison_summary.csv",
+    "sha256": "56f2784ac0f0f2b97bddd8af03970e0a27b061741cd53a45fe30743a84525591"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/recording_spec.json",
+    "sha256": "7f3f7643b8e2221f709312db29c04d1e0147343db93360425e02e23e054564cd"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/units_default.csv",
+    "sha256": "f7c341bf23b69c3b45131fe4d6f0ffbc296e7dccb14a488e53d55426bd1d9631"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/agreement_nofilter.csv",
+    "sha256": "c0661efd9da40c672dd0561f2ec657e4d136673aad57c162c6d90fb912adb8e2"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/origin_verified.json",
+    "sha256": "06cb51f5bfcf3fa598b353a190f64bf55122a1002bb90d420dd68423b21d2597"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/origin_anchors_checked.csv",
+    "sha256": "cc1027f807f2e81001d4e4a0e6b6dfda1e6105296e8dfb94fd59c8b0da5ee331"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/origin_anchors_B.csv",
+    "sha256": "b187a61138b4169b3794516068225c36ecd36b990233c5f71467f095b8b58c47"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/agreement_default.csv",
+    "sha256": "240b121d237c1f97b9a6d5d85b5f4212191d91447ced4ea3d31546941be73101"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/independent_sorting/sorter_defaults.json",
+    "sha256": "c852175a6458f6f5a782a9e275f06ef2b6d93750d9edf34fc8c33280b7c2fdc6"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/candidate_selection/main_units.csv",
+    "sha256": "19ef4237c50ccdca6b515e2be05ecba9fc6d7e1803f6ab17161ea12bea40c953"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/candidate_selection/main_spikes.csv",
+    "sha256": "d65136ede811d9f74ec43f5a621e1ea46f34b4a9185d3e9cd45dbfbbf05bd08d"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/candidate_selection/tier_units.csv",
+    "sha256": "b198929e2040c364fd9fbf3209c82fbdb3bcd83180bb730bdecfb135e575547b"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/10_pair_correlations/pair_summary.csv",
+    "sha256": "ba3f89ce5dd63aef1409a4bf9fb4aa5f52e7d34175b65459775dc85c0e506699",
+    "reuse": "identical primary event identities and sample times; unchanged cell 17"
+  },
+  {
+    "dataset": 12,
+    "source": "set12/results/10_pair_correlations/correlograms.npz",
+    "sha256": "6e96e32c5e5914b84c10ab9c47429c7be49797d3cf8625d9ec7e80bb2b3c4b7d",
+    "reuse": "identical primary event identities and sample times; unchanged cell 17"
+  }
+]

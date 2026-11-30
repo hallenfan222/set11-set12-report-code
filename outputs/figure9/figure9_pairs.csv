@@ -1,0 +1,9 @@
+unit_a,unit_b,spikes_a,spikes_b,lag_window_pairs,peak_count,p_peak,p_holm,significant,plot_page,in_A_a,in_A_b,in_A,in_B_a,in_B_b,in_B,zero_bin_is_peak,zero_bin_is_only_peak,peak_lag_ms,near_duplicate
+CH07_C1,CH20_C1,539,50,51,40,1e-06,0.000496,True,1,no,no,no,yes,yes,yes,False,False,-1,False
+CH07_C1,CH20_C5,539,584,736,538,1e-06,0.000496,True,1,no,yes,yes,yes,yes,yes,True,True,0,True
+CH08_C7,CH10_C4,135,150,164,132,1e-06,0.000496,True,1,no,yes,yes,yes,yes,yes,True,True,0,True
+CH20_C1,CH20_C5,50,584,57,43,1e-06,0.000496,True,7,no,yes,yes,yes,yes,yes,False,False,1,False
+CH43_C4,CH45_C6,317,481,40,9,1.9e-05,0.009291,True,13,no,no,no,yes,yes,yes,True,True,0,False
+CH43_C8,CH45_C6,1034,481,230,50,1e-06,0.000496,True,13,yes,no,yes,yes,yes,yes,True,True,0,False
+CH50_C3,CH50_C6,407,122,77,54,1e-06,0.000496,True,14,yes,no,yes,yes,yes,yes,False,False,1,False
+CH50_C6,CH50_C8,122,292,38,26,1e-06,0.000496,True,14,no,no,no,yes,yes,yes,False,False,-1,False

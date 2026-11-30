@@ -8,7 +8,8 @@ D = Path(os.environ['R60_RUN'])
 O = Path(os.environ['FOOTPRINT_OUT'])
 O.mkdir(parents=True, exist_ok=True)
 R = D / 'results'
-F = D / 'RETURN_TO_CLAUDE'
+F = Path(os.environ['FOOTPRINT_INPUTS'])
+CACHE = Path(os.environ['FOOTPRINT_CACHE'])
 FS = 30000
 OFF = np.arange(-30, 61)
 C = [f'contact_{i}' for i in range(6)]
@@ -79,7 +80,7 @@ def cc(a, b):
 def setup():
     ch = pd.read_csv(R / '01_input_check/channels.csv').query('include').set_index('channel')
     rec = pd.read_csv(R / '01_input_check/recording_summary.csv').iloc[0]
-    rawpath = D / 'r60_run/bombcell/cache/b_preprocessed_uv.float32'
+    rawpath = CACHE
     assert rec.sample_rate_hz == FS and (not rec.gaps_in_valid_recording) and (not rec.overlaps_in_valid_recording)
     assert rawpath.stat().st_size == int(rec.valid_samples) * len(ch) * 4
     voltage = np.memmap(rawpath, dtype='float32', mode='r', shape=(int(rec.valid_samples), len(ch)))

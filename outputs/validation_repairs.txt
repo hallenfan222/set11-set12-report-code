@@ -1,0 +1,28 @@
+caps.log
+validate_inputs_and_shared_event_ids ok
+pre_dedup_flows ok
+cap8_amplitude_inputs error
+Traceback (most recent call last):
+  File "report/cap_compare.py", line 394, in <module>
+    compute()
+  File "report/cap_compare.py", line 225, in compute
+    amp[k] = m
+    ^^^
+NameError: name 'amp' is not defined. Did you mean: 'tmp'?
+
+cases.log
+trace_cases_and_measure_signed_physical_templates error
+Traceback (most recent call last):
+  File "report/cap_cases.py", line 231, in <module>
+    cases()
+  File "report/cap_cases.py", line 200, in cases
+    templates([byold[old] for old in selected], selected, 'old_groups')
+  File "report/cap_cases.py", line 142, in templates
+    physical = [list(gg[ccols].iloc[0].astype(int)) for gg in parts]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "report/cap_cases.py", line 142, in <listcomp>
+    physical = [list(gg[ccols].iloc[0].astype(int)) for gg in parts]
+                        ^^^^^
+NameError: name 'ccols' is not defined
+
+Repairs: restored amp dictionary initialization and ccols import. Both reruns passed.

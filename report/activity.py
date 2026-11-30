@@ -18,10 +18,9 @@ def functions(code, names, state):
 
 def run(dataset, archive, out, pairs):
     repo = Path(__file__).resolve().parents[1]
-    root = repo if dataset == 11 else repo / 'set12'
     source = archive if dataset == 11 else archive / 'set12'
     results = source / 'results'
-    cells = json.loads((root / f'set{dataset}_analysis.ipynb').read_text())['cells']
+    cells = json.loads((repo / f'set{dataset}_analysis.ipynb').read_text())['cells']
     code = [''.join(c['source']) for c in cells]
     units = pd.read_csv(results / '07_quality/unit_summary.csv')
     spikes = pd.read_csv(results / '07_quality/spike_times.csv')

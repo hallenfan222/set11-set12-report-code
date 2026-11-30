@@ -3,5 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 results/
-set12/results/
 02_raw_data/
+.qc_env/
+.si_env/
