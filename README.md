@@ -1,2 +1,86 @@
-# set11-set12-report-code
-Analysis code for the Set11 and Set12 auditory electrophysiology report.
+# Set11 and Set12 report code
+
+Code for the electrophysiology project report: the two analysis notebooks, their required helpers, and the scripts behind the reported comparisons and response figures. Start with the notebooks and use the table below to locate a particular result.
+
+This is a compact code collection, not a new analysis or a replacement for the [group archive](https://github.com/jaxjzjz/set11-spike-sorting-reanalysis). It contains no recordings, waveform caches, or result tables. The source snapshot is `1a82cb9e93adb2086659cbc42ec2088ef32ab40b`, with the final local Appendix C plotting code and historical experiment scripts listed in [SOURCES.json](SOURCES.json). Access to the private archive and course data must be arranged separately.
+
+## Code map
+
+| Report content | Code |
+|---|---|
+| Set11: preprocessing, detection, R60 merging, PCA/GMM, quality review, deduplication, sound/frequency/phase analysis and pair correlations | [set11_analysis.ipynb](set11_analysis.ipynb) |
+| Set12: the corresponding analysis, including its wavelet calibration | [set12/set12_analysis.ipynb](set12/set12_analysis.ipynb) |
+| Numerical review and candidate/A/B selection | [workflow/selection.py](workflow/selection.py), [workflow/make_numeric_review.py](workflow/make_numeric_review.py) |
+| Bombcell adapter and independent MountainSort5 runs | [workflow/qc_adapter.py](workflow/qc_adapter.py), [workflow/rebuild.py](workflow/rebuild.py) |
+| Hungarian matching for tier A | [workflow/compare_sorters.py](workflow/compare_sorters.py) |
+| Common-baseline response curves, peak amplitude intervals, response spans and VS summaries (Figures 4–8) | [report/response.py](report/response.py), [report/plots.py](report/plots.py) |
+| Final Appendix C curves, including all tied maxima | [report/appendix_c.py](report/appendix_c.py) |
+| Four MountainSort5 runs, 411/407-unit comparisons and consensus | [report/sorter_runs.py](report/sorter_runs.py) |
+| GMM cap 5/8/30 comparison, event lineage and waveform cases (Tables 1/4; Figures 2/3) | [report/gmm_caps.py](report/gmm_caps.py), [report/cap_compare.py](report/cap_compare.py), [report/cap_cases.py](report/cap_cases.py) |
+| Historical 411-to-407 footprint/independent-template experiment | [report/footprint.py](report/footprint.py), [report/merge_groups.py](report/merge_groups.py) |
+| Historical Set11 wavelet threshold calibration | [report/wavelet_calibration.py](report/wavelet_calibration.py) |
+| Rice noise-crossing estimate | [report/noise.py](report/noise.py) |
+| Shared-spike flags and the 30-unit sensitivity analysis | [report/shared.py](report/shared.py) |
+| SU+MU supplementary cohorts and tests | [report/activity.py](report/activity.py) |
+
+## Main analysis
+
+Use Python 3.11. The notebook/report dependencies are in [requirements.txt](requirements.txt). The recorded QC environment is in [workflow/config/environment.json](workflow/config/environment.json); its Bombcell source commit and parameter files are retained. Independent sorting used SpikeInterface 0.106.0 and MountainSort5 0.5.10 in a separate environment. The three contributed Set11 runs used SpikeInterface 0.105.4; their MountainSort5 version was not supplied.
+
+Set `SPIKE_PROJECT_DIR` to the course-data directory containing:
+
+```text
+02_raw_data/Set 11/
+02_raw_data/Set 12/
+01_original_submissions/analysis-tools/NeuroData/Python3/OpenEphys.py
+```
+
+The notebooks retain the original data reader. The course-supplied reader and restricted input files are not redistributed here. Open Set11 from the repository root and Set12 from `set12/`.
+
+1. Run notebook cells 1–11. In a terminal using the QC environment, run `python workflow/rebuild.py 11 qc` (use `12` for Set12). This builds metrics for the current grouping.
+2. Run cells 12–14. Start cell 15 to write `candidate_selection/`; on a fresh run it stops when independent-sorter inputs are not yet present.
+3. Run `python workflow/rebuild.py 11 mountain`. For Set11, place the three contributed `spikes_nov02.csv`, `spikes_default.csv`, and `spikes_nofilter.csv` exports in `results/independent_sorting/`; they are required to reconstruct the report's four-run tier A. Set12 generates its default and `filter=False` exports itself.
+4. Run `python workflow/compare_sorters.py 11`, then rerun notebook cells 15–17. Use dataset `12` and `set12/results/` for Set12.
+
+The reader/QC/sorting steps require substantial local disk space; `rebuild.py --scratch PATH` selects a temporary workspace. A fresh sorter run may not exactly reproduce an archived run on a different dependency stack. Use the archived spike exports for an exact comparison of the reported tier assignments.
+
+The reported candidate cohorts are 148 units/99,357 spikes for Set11 and 1 unit/197 spikes for Set12. The A-union-B cohorts are 32/14,585 and 1/197. The notebooks use the A-union-B lists for cells 16–17, 9,999 within-repeat frequency permutations and 999,999 interval-jitter draws. Set12 has zero testable primary unit pairs.
+
+## Response figures from saved results
+
+Let `ARCHIVE` be a local checkout of the group archive, including its saved `results/`, `set12/results/`, and `comparisons/su-mu/` tables. Use a new output directory.
+
+```sh
+python report/response.py "$ARCHIVE" --out response_output
+python report/plots.py response_output
+python report/appendix_c.py "$ARCHIVE" --out appendix_c_output
+```
+
+These scripts reconstruct trial counts from saved spikes and TTL trial tables, and check them against the saved frequency counts. They do not redetect or sort spikes. The six cohorts are Set11 A-union-B/MUA_B/MUA_all (32/45/314) and Set12 A-union-B/MUA_B/MUA_all (1/4/58).
+
+The final descriptive curves subtract each unit's common baseline across all 410 pre-stimulus windows. Peak amplitude intervals use 10,000 whole-repeat bootstrap draws, seed 11, and find the maximum again in each draw. The single-unit Set12 curve also has pointwise intervals at fixed frequencies. These differ from the notebooks' seed-16 peak-location stability calculation and frequency-specific baseline curves. The saved frequency-effect p and q values are reused unchanged.
+
+## Supplementary calculations
+
+```sh
+python report/activity.py 11 "$ARCHIVE" --out activity11
+python report/activity.py 12 "$ARCHIVE" --out activity12
+# Add --pairs to run the MUA_B interval-jitter analysis.
+python report/shared.py "$ARCHIVE/results/main_selection/main_spikes.csv" \
+  --pairs "$ARCHIVE/results/10_pair_correlations/pair_summary.csv" --out shared_output
+python report/noise.py 12 "$SET12_RUN" --out noise_output
+```
+
+`activity.py` reuses the notebook's functions and saved post-deduplication events. MUA_all contains both SU and MU groups with at least 34 events and no unresolved flags; MUA_B also requires amplitude/threshold >=2. Each cohort has its own BH family. Pair tests use MUA_B only: 999,999 draws for at most 3,000 pairs, otherwise 99,999. `shared.py` uses the original +/-0.5 ms, 0.5 rule and recomputes Holm over the retained original pair p values; it does not rerun jitter. `noise.py` also accepts dataset `11`; it expects the original experiment directory layout, not just the compact archive.
+
+## Historical experiments
+
+These entries read the original experiment inputs. The large caches remain outside this repository.
+
+- `python report/sorter_runs.py "$R60/SI_RUN" "$FOOTPRINT" --out sorter_output` reads the local saved sorting, three contributed exports, original R60 main events, the amplitude diagnostic and the 407-unit trial mapping.
+- `python report/cap_compare.py "$R60" --trial-events "$FOOTPRINT/trial_main_events.csv" --out cap_output` reads the cap-5/cap-8 directories under `R60/DIAG/`, all three waveform/event mappings, and the earlier `SI_RUN/comparison/` results. Then run `report/cap_cases.py` with the same arguments to draw the signed multi-contact template cases.
+- `python report/gmm_caps.py 5 --out cap5_code` prepares a separate notebook with only the GMM cap changed. It does not rerun sorting. Repeat for cap 30 as needed; the final source notebook already uses cap 8. Historical cohort counts remain tied to the recorded input signatures.
+- Set `R60_RUN` and `FOOTPRINT_OUT`, then run `python report/footprint.py` followed by `python report/merge_groups.py`. Required inputs include `RETURN_TO_CLAUDE/footprint_*.csv`, the R60 event/waveform tables and `r60_run/bombcell/cache/b_preprocessed_uv.float32`. The 407-unit experiment is historical, not the final cap-8 cohort.
+- `python report/wavelet_calibration.py "$CALIBRATION_SNAPSHOT" "$SET11_DATA" --out calibration_output` reproduces the historical Set11 calibration. The snapshot must contain `retained_events.csv`, `spike_times.csv`, `peak_members.csv`, `01_input_check/` and `05_waveforms/` from that calibration run. The Set11 threshold was calibrated on the earlier R30 snapshot and then retained; applying this script to a later grouping is a different calibration. Set12's calibration remains in its notebook. Calibration labels are proxy pairs, not human-confirmed neuron identities.
+
+The command-line paths select input/output locations; they do not select new scientific thresholds. The historical readers retain identity and time-axis checks. Consult [SOURCES.json](SOURCES.json) for exact source files and [VALIDATION.md](VALIDATION.md) for the checks completed when preparing this collection.

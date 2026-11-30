@@ -1,0 +1,173 @@
+{
+  "source_repository": "https://github.com/jaxjzjz/set11-spike-sorting-reanalysis",
+  "source_commit": "1a82cb9e93adb2086659cbc42ec2088ef32ab40b",
+  "prepared_date": "2026-11-29",
+  "note": "Derived from the team analysis and saved experiment code. Original source files and results remain unchanged. New entry points are identified separately; historical inputs are not bundled.",
+  "files": [
+    {
+      "file": "set11_analysis.ipynb",
+      "source": "set11_analysis.ipynb",
+      "source_sha256": "3d472110acd56ce482538986b6ae3624a840d6fd2303d7f07325d74dbdab18cd",
+      "origin": "source repository snapshot",
+      "file_sha256": "3d472110acd56ce482538986b6ae3624a840d6fd2303d7f07325d74dbdab18cd"
+    },
+    {
+      "file": "set12/set12_analysis.ipynb",
+      "source": "set12/set12_analysis.ipynb",
+      "source_sha256": "e2283e9ca95a399126512d77b4f9f9bb6df574c33e0f828513b82ce12a8e3d54",
+      "origin": "source repository snapshot",
+      "file_sha256": "e2283e9ca95a399126512d77b4f9f9bb6df574c33e0f828513b82ce12a8e3d54"
+    },
+    {
+      "file": "workflow/selection.py",
+      "source": "workflow/selection.py",
+      "source_sha256": "e868958379f33df94b822d579a24bdb7c73521c54638ccd57191a069d7e2b3dd",
+      "origin": "source repository snapshot",
+      "file_sha256": "202691e8da2c9771683d25b5e0e9047fc9101142dffe6a0b0be7033ccba3ae25"
+    },
+    {
+      "file": "workflow/rebuild.py",
+      "source": "workflow/rebuild.py",
+      "source_sha256": "b57fafe97c7e55580ac3b861b9d9595465e481b0188ff0744831469bd42a4ec9",
+      "origin": "source repository snapshot",
+      "file_sha256": "af789e41dced42ef25c9d5c60c56ac36b08f1f1f8f47a8bd0845660cef7ba0fb"
+    },
+    {
+      "file": "workflow/qc_adapter.py",
+      "source": "workflow/qc_adapter.py",
+      "source_sha256": "274d272e2d54a9c66e73d00966f65111acb3265b6751310f35f36b02ae185d2e",
+      "origin": "source repository snapshot",
+      "file_sha256": "537ae2ff0cc2d39fb99f9904fe66049d1edb75d5812fbd9a5fdbb6d5222a2343"
+    },
+    {
+      "file": "workflow/make_numeric_review.py",
+      "source": "workflow/make_numeric_review.py",
+      "source_sha256": "ba504eaa8ca6a1ce5fc662f5ec2111c33bccc12d95534870ec430b7f454c3ae4",
+      "origin": "source repository snapshot",
+      "file_sha256": "039468099864a9780139597ca20cfb86ae9a5564fd55e446dc65b4ac614f864e"
+    },
+    {
+      "file": "workflow/compare_sorters.py",
+      "source": "workflow/compare_sorters.py",
+      "source_sha256": "b1bd2c2efdbb11e7878858e1f7b83d0d1b075400ee016b62610ed97b77452309",
+      "origin": "source repository snapshot",
+      "file_sha256": "0a4b1233db748fe8bcb45b9d7f90026e9bc5f5763219c2cc1392dc43fb125154"
+    },
+    {
+      "file": "workflow/config/thresholds_used.json",
+      "source": "workflow/config/thresholds_used.json",
+      "source_sha256": "cd32b2124908bd31ed21e47a2f9c2425621e7dd8339cf4678fc32de99da062e1",
+      "origin": "source repository snapshot",
+      "file_sha256": "cd32b2124908bd31ed21e47a2f9c2425621e7dd8339cf4678fc32de99da062e1"
+    },
+    {
+      "file": "workflow/config/qc_params.json",
+      "source": "workflow/config/qc_params.json",
+      "source_sha256": "a21dfaad9105e709d7c8248ad2eb69928c9758dffb2bb8f9d7db2f42c2867b68",
+      "origin": "source repository snapshot",
+      "file_sha256": "a21dfaad9105e709d7c8248ad2eb69928c9758dffb2bb8f9d7db2f42c2867b68"
+    },
+    {
+      "file": "workflow/config/environment.json",
+      "source": "workflow/config/environment.json",
+      "source_sha256": "99064c75d5a75aaf0dd5bdfc0b4de68f493d052005c61c83dcb683f4a05d9e27",
+      "origin": "source repository snapshot",
+      "file_sha256": "99064c75d5a75aaf0dd5bdfc0b4de68f493d052005c61c83dcb683f4a05d9e27"
+    },
+    {
+      "file": "report/response.py",
+      "source": "comparisons/response-properties/scripts/analysis.py",
+      "source_sha256": "f57fcf04072703405d0c0a8ef135129ad63ebe000f5eb3d39d77f6fa931e2c09",
+      "origin": "source repository snapshot",
+      "file_sha256": "fed93882d27ede95355fb51303d67311ad47d2139f6bff304b0196c3e269f81a"
+    },
+    {
+      "file": "report/plots.py",
+      "source": "comparisons/response-properties/scripts/plots.py",
+      "source_sha256": "487900da907bbf6ab2a51c5e3e593cd1b5fca46e905ced04e025b08e1c7a3177",
+      "origin": "source repository snapshot",
+      "file_sha256": "95181548d2c71a515c17194c34f092a0332a912a8ce4d9eabd8bfdec8a78f801"
+    },
+    {
+      "file": "report/appendix_c.py",
+      "source": "Final local Appendix C/plot_frequency.py",
+      "source_sha256": "67f1de25c0279c07e9e41bfa447e9d758156944fbad7d0293193cbeb0eb9671d",
+      "origin": "saved local experiment",
+      "file_sha256": "b1422a30710d2d9dc5267f0b4be5a9166bd616b10bf22e2cb632a6ba3a85dde5"
+    },
+    {
+      "file": "report/footprint.py",
+      "source": "Historical R60 footprint experiment/measure.py",
+      "source_sha256": "f371ec2eb023eb9ab04c2148327ec8c92ff68bf920db1aee30a08be311fec351",
+      "origin": "saved local experiment",
+      "file_sha256": "be6dce792aa6e17c37ce7e483c1f1fdbb6993058816809bfe32b53fb25820232"
+    },
+    {
+      "file": "report/merge_groups.py",
+      "source": "Historical R60 footprint experiment/decide.py",
+      "source_sha256": "a22f2ae4e44ea49bfef29d98d86135e84ce14d169c3b70e1d7c9384117be8486",
+      "origin": "saved local experiment",
+      "file_sha256": "c6d70ff922b8d66030e0dedeb3081ef63d7291d001f4839ba0b4559a381accf7"
+    },
+    {
+      "file": "report/wavelet_calibration.py",
+      "source": "SET11_WAVELET_DEDUP_2026-11-22/wavelet_experiment.py",
+      "source_sha256": "bddfd58a8b2cccff3b64c228916b6ff2a423454ff9fb6dd86fae077f03a64b86",
+      "origin": "saved local experiment",
+      "file_sha256": "595c905120fde61f0529ffc3d556b64b771c3c82f7ccfc07c808636c23e55c50"
+    },
+    {
+      "file": "report/noise.py",
+      "source": "Original Set11/Set12 noise diagnostic/diagnose.py",
+      "source_sha256": "521a2802feadd06146d9fb5c9179ab18dfb8fca382dd74c44d9a9f0195957073",
+      "origin": "saved local experiment",
+      "file_sha256": "a050d095b4c5ae770f483cbfdfdd0f877b5b0aef4bc2933931cf8b8942376569"
+    },
+    {
+      "file": "report/shared.py",
+      "source": "R60/shared_event_filter.py and SI_RUN/comparison/compare_runs.py",
+      "source_sha256": "7ecf2596ed2f3bb12e2d26d734dc81071008664e508a5aa0e2142a38808af76c",
+      "origin": "saved local experiment",
+      "file_sha256": "36729cbb4fedb19b3d058a90daf6c391f8e2fca91961d15a3b2bbcb873e77b1f"
+    },
+    {
+      "file": "report/cap_compare.py",
+      "source": "R60/SI_RUN/comparison_gmm_cap_sensitivity/analyze.py",
+      "source_sha256": "7c03e454e5efbef5b43c8eb348d6f373715b723aa222a4f4eb0571a8963cff5c",
+      "origin": "saved local experiment",
+      "file_sha256": "3cfc2475a7cbb4efcf0b08abfd42a3c35a125620bafe1d02504d4d86b6d2cecd"
+    },
+    {
+      "file": "report/cap_cases.py",
+      "source": "R60/SI_RUN/comparison_gmm_cap_sensitivity/cases.py",
+      "source_sha256": "8f36002b92c651647f378f6b292b9af25c9d823d0f386f8d30850030c6e14d93",
+      "origin": "saved local experiment",
+      "file_sha256": "b618a53fb095460c4fb8ed68dba75e4d355d0c7342cfdb3d82d9d9b54f74e9f5"
+    },
+    {
+      "file": "report/sorter_runs.py",
+      "source": "R60/SI_RUN/comparison/compare_runs.py",
+      "origin": "saved local experiment",
+      "source_sha256": "1beabe2958a1950b1667b298254f124223b50335f69bff285766816cf7e1710f",
+      "file_sha256": "a8be83ed9c75439e0b3bae2cbccf81f92384cde344931efdd581fe3797c4fe8e"
+    },
+    {
+      "file": "report/activity.py",
+      "source": "Small entry point reusing notebook cells 15-17 for the documented SU+MU cohorts",
+      "origin": "curation entry point",
+      "file_sha256": "5f24f8d2930f0ff2cb267616865cd0405519ab6bdafbdda082714eeeb60d3023"
+    },
+    {
+      "file": "report/gmm_caps.py",
+      "source": "Small entry point making a notebook copy with only the GMM cap changed",
+      "origin": "curation entry point",
+      "file_sha256": "01edfa4d193c66b6948368621af708c4d8f8798bdd17983410d1d4a290d76b47"
+    },
+    {
+      "file": "requirements.txt",
+      "source": "Unchanged source repository requirements",
+      "origin": "source repository snapshot",
+      "file_sha256": "c86618ecc90cabc3fcbac7da1e8ca025d5f9c7176b988290a95fd67413930e7e"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "compute_amplitude_cutoff": true,
+  "compute_distance_metrics": false,
+  "compute_drift": false,
+  "split_non_somatic": false,
+  "compute_valid_periods": false,
+  "valid_periods_params": null,
+  "presence_ratio_bin_duration_s": 56.09813333333334,
+  "drift_interval_s": 60,
+  "drift_min_spikes": 100,
+  "plot_histograms": false,
+  "plot_waveforms": false,
+  "plot_upset": false,
+  "waveform_ylims": [
+    -300,
+    100
+  ],
+  "figsize_histograms": [
+    15,
+    10
+  ]
+}
